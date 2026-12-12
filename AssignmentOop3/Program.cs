@@ -34,7 +34,11 @@
              */
             #endregion
 
-
+            #region part02 Q5
+            /*Aggregation :weak relationship and Drived can live without DeliveryCenter 
+             * Composition :Strong relationship and DeliveryAddress outlive its shipment.
+             */
+            #endregion
         }
     }
 }
