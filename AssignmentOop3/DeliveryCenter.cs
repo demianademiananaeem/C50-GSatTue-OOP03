@@ -73,11 +73,9 @@ namespace AssignmentOop3
         public void PrintAllShipments()
         {
             Console.WriteLine("--- All Shipments ---");
-
-            for (int i = 0; i < shipments.Length; i++)
+            foreach (Shipment shipment in shipments) 
             {
-                if (shipments[i] != null)
-                    shipments[i].PrintShipment();
+                shipment.PrintShipment();
             }
         }
     }
