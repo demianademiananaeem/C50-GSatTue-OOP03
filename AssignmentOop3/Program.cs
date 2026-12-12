@@ -5,6 +5,22 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
+            #region Part01 Q1
+            /* a)
+             * -Overloading:
+             * It means having multiple methods with the same name 
+             * but differet parameters (number or type) in the same class
+             * -Overriding:
+             * It mean redefining a method in a derived class that exists 
+             * in the base class using the override keyword
+             */
+            /*b)
+             *-Static Binding:
+             *the method call is resolved at compile time like method overloading
+             *-Dynamic Binding:
+             *the method call is resolved at runtime like method overriding
+             */
+            #endregion
         }
     }
 }
