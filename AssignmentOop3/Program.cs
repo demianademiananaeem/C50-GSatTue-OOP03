@@ -21,6 +21,18 @@
              *the method call is resolved at runtime like method overriding
              */
             #endregion
+
+            #region Part01 Q2
+            /* a)
+             * It stops the inheritance chain completely.
+             * b)
+             * A sealed class cannot be inherited 
+             * A sealed method cannot be overridden in derived  classes
+             * c)
+             * no, a sealed method cannot be overridden because the sealed 
+             * keyword prevents further overriding in derived classes
+             */
+            #endregion
         }
     }
 }
